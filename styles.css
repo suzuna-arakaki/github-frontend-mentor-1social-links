@@ -1,0 +1,76 @@
+.container {
+  justify-content: center;
+  text-align: center;
+  width: 400px;
+  height: 550px;
+  position: relative;
+  background-color: rgb(26, 26, 26);
+  color: rgb(240, 240, 240);
+  margin: 0 auto;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 50px 0;
+  border-radius: 20px;
+}
+
+#robbin_img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+h1 {
+  margin-bottom: 0;
+}
+
+#address {
+  color: rgb(125, 179, 79);
+  margin: 10px 0 30px;
+  font-weight: bold;
+}
+
+.container ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+li.list-skill {
+  background-color: rgb(61, 61, 61);
+  width: 80%;
+  padding: 0.75rem 0;
+  margin: 5px 0;
+  border-radius: 10px;
+  text-align: center;
+}
+
+li.list-skill:hover {
+  background-color: rgb(125, 179, 79);
+  color: rgb(61, 61, 61);
+  font-weight: bold;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+#link {
+  color: white;
+  text-decoration: none;
+}
+
+.attribution {
+  margin-top: 15px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 50%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    width: 40%;
+  }
+}
